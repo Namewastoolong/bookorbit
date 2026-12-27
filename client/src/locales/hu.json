@@ -11602,6 +11602,8 @@
     "report": {
       "bookTitle": "Sikertelen metaadat-lekérések",
       "authorTitle": "Sikertelen szerzőbővítések",
+      "authorScope": "Az újrapróbálás minden futtatás és oldal összes jelenlegi sikertelen elemét magában foglalja.",
+      "authorLoadFailed": "A sikertelen szerzők betöltése sikertelen volt.",
       "noFailedItems": "Nincsenek sikertelen elemek.",
       "retryAllFailed": "Összes sikertelen újrapróbálása",
       "bookFallback": "Könyv #{id}",
@@ -16409,6 +16411,7 @@
       "viewRequests": "Kérések megtekintése",
       "openLibrary": "Könyvtár megnyitása",
       "openBook": "Könyv megnyitása",
+      "viewFailedAuthors": "Sikertelen szerzők megtekintése",
       "emailSettings": "Email-beállítások"
     },
     "empty": "Még nincsenek értesítések",
